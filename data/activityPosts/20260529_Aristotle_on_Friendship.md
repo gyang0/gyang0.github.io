@@ -1,7 +1,7 @@
 One of my favorite lines from Aristotle is still the one I found thumbing through my copy of *From Alpha to Omega*:
 <div style="display: flex; justify-content: center">
     <div>
-        <p style="margin: 0; width: 800px; color: var(--dark-grayish); text-align: center"><em>ἔτερος γὰρ αὐτὸς ὁ φίλος ἐστίν</em></p>
+        <p style="margin: 0; width: 800px; color: var(--dark-grayish); text-align: center"><em>ἕτερος γὰρ αὐτὸς ὁ φίλος ἐστίν</em></p>
         <p style="font-size: 18px; float: right">(Nicomachean Ethics 1170b6-7)</p>
     </div>
 </div>
