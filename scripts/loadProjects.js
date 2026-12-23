@@ -30,6 +30,7 @@ const tagColors = {
     //"Relativity": [219, 215, 105],
     "Quantum Mech": [43, 37, 219],
     "Electromagnetism": [29, 135, 27],
+    "Relativity": [189, 55, 119],
     "CS": [150, 76, 26],
     //"Particles": [115, 40, 166],
 
@@ -106,7 +107,7 @@ function addProjects(filter){
                     
                     <div class="project-tags-container">${tagsCode}</div>
 
-                    <p style="color:var(--txt-color); margin-top: -3px">Created ${Math.floor(proj.made/10000)}</p>
+                    <p style="color:var(--txt-color); font-size: 12px">Created ${Math.floor(proj.made/10000)}</p>
                 </div>
             </a>`;
     }

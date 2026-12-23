@@ -120,7 +120,7 @@ pre > code {
 	padding-top: 20px;
 	padding-bottom: 20px;
 
-	margin: 0;
+	margin: 0 auto;
 
 	color: white;
 	float: left;
@@ -139,6 +139,10 @@ pre > code {
 
 	color: rgb(149, 149, 247);
 	font-size: 27px;
+}
+
+#darkmode-btn:hover {
+	cursor: pointer;
 }
 
 .filters {
@@ -678,4 +682,89 @@ figcaption {
 .notes-status:hover .notes-status-tooltip {
 	opacity: 0.9;
 	visibility: visible;
+}
+
+
+/* Search bar */
+.searchbar-caps {
+	margin: 0 auto;
+}
+
+.searchbar-caps input {
+	padding-left: 10px;
+	width: 500px;
+	height: 40px;
+	background-color: var(--bg-color);
+	color: var(--txt-color);
+	border: 3px solid var(--bluish);
+	border-radius: 5px;
+	
+	font-size: 25px;
+}
+
+.searchbar-caps i {
+	padding: 5px;
+	font-size: 35px;
+	color: var(--txt-color);
+}
+
+.checkbox-caps-label {
+	font-family: Ubuntu;
+	font-size: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.cap-thumbnails {
+	height: 230px;
+	width: 225px;
+
+	margin-top: 50px;
+	margin-right: 25px;
+
+	border-radius: 3px;
+	text-decoration: none;
+
+	position: relative;
+	box-shadow: 3px 3px 10px rgb(0, 0, 0);
+}
+
+.cap-thumbnails:hover {
+	cursor: pointer;
+}
+
+.cap-thumbnails-img-container {
+	width: inherit;
+	height: 150px;
+	position: relative;
+	overflow: hidden;
+}
+
+.cap-thumbnails-img-container img {
+	border-bottom: 2px solid rgb(0, 0, 0, 0.3);
+}
+
+.cap-thumbnails-text {
+	margin-top: 160px;
+}
+
+.cap-thumbnails-text p {
+	color:var(--txt-color);
+	font-size: 15px;
+	margin: 0;
+	margin-left: 15px;
+	margin-right: 10px;
+
+	line-height: 1.4em;
 }

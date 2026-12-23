@@ -1,5 +1,5 @@
 {
-    "Physics / Math": {
+    "Physics": {
         "projects": [
             {
                 "title": "Quantum OPD Calculations",
@@ -30,6 +30,16 @@
                 "description": "Analysis of 3 heuristics for quantum error correction on surface codes.<br><br>Semester 2 project for UP135.",
                 "image": "images/projects/2026_surface_codes.png",
                 "linkTo": "data/documents/20260522_surface_codes_heuristics.pdf"
+            },
+            {
+                "title": "Love Numbers of Black Holes",
+                "details": "",
+                "author": "Gene Yang",
+                "made": 20261212,
+                "tags": ["Relativity", "CS"],
+                "description": "Explorations into the vanishing static tidal Love numbers of Schwarzschild black holes.<br><br>And further topics in black hole perturbation theory.",
+                "image": "images/projects/2026_love.png",
+                "linkTo": "https://github.com/gyang0/love"
             }
         ],
         "other": [

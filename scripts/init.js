@@ -85,6 +85,7 @@ function pageSetup(){
             <li><a href="index.html">Home</a></li>
             <li><a href="projects.html">Projects</a></li>
             <li><a href="activity.html">Posts</a></li>
+            <li><a href="random.html">Caps&nbsp; <span style="display:inline-block;line-height: 1; vertical-align: middle; font-size: 1em">&#127870;</span></a></li>
         </ul>
 
         <div id="darkmode-btn">
