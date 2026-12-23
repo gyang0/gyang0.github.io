@@ -111,7 +111,7 @@ function cap_sieve(keys){
  * Called on initial page load.
  */
 function updateRandomPage(){
-    readData('./data/randomData.json')
+    readData('./data/capData.json')
         .then(res => res.json())
         .then((obj) => {
             // 'obj' contains the project data in JSON format.
