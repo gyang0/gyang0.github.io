@@ -1,10 +1,15 @@
-First of all, happy almost New Year. We're entering a prime year, and a twin prime at that.
+## Dear Reader
+<hr style="width:70%; margin-top: 10px; margin-bottom: 10px">
 
-If you've been tracking my projects and posts&mdash;which no one but my Mom does, probably&mdash;you'll see a recent interest in black hole physics. I don't expect to make this a career, but it's satisfying to learn about and seems pretty relevant in modern physics. A cool topic I came across during my foray into black hole Love numbers (stay tuned for February...) was Chandrasekhar duality. It's actually not that complicated while being mathematically rich.
+First of all, happy almost New Year 🎉. We're entering a prime year, and a twin prime at that.
 
 This year was a mess, but honestly I did learn a lot of physics. In January, I didn't even know what a Lagrangian was, and now, I can almost pretend to understand general relativity. Had a lot of experiences I'm glad I had, met some people I'm glad I met. To sort of "mark" current progress and how much I still have to learn, I wanted a post on black hole physics before the year was over. So this is the result. It seemed like a fitting way to wrap up this inferno of a year.
 
-The post is an amalgamation of my months-long <a href="https://github.com/gyang0/love" target="_blank">Love number project writeup</a> on GitHub, several review articles on arXiv, and bits & pieces from what little I know. It's meant to be a simplified overview focused on one concept, lesser in scope than my GitHub notes.
+And there's the elephant in the room. I never expected in my wildest dreams that AI would solve the Riemann hypothesis, Birch & Swinnerton-Dyer, and (maybe) Navier-Stokes in one year. I am kind of relieved that so far, physics has proven more resistant to AI than mathematics. Nature doesn't give up her secrets that easily. Then again, I'm not sure what to expect for 2027. Personally, I'll keep doing physics even if AI solves quantum gravity, just because I can't not do physics, but the landscape might become drastically different.
+
+Whatever happens with AI, physics is still beautiful, and this is a post (partially) brought on by a need to remind myself of that. If you've been tracking my projects and posts&mdash;which no one does, who am I kidding&mdash;you'll see a recent interest in black hole physics. I don't expect to make this a career, but it's satisfying to learn about and seems pretty relevant in modern physics. A cool topic I came across during my foray into black hole Love numbers (stay tuned for February...) was Chandrasekhar duality. It's actually not that complicated while being mathematically rich.
+
+The post is an amalgamation of my months-long <a href="https://github.com/gyang0/love" target="_blank">Love number project writeup</a> on GitHub, several review articles on arXiv, and bits & pieces from what little I know. It's meant to be a simplified overview focused on one concept, lesser in scope than my GitHub notes. Enjoy.
 
 <figure>
     <img style="width:200px" src="https://upload.wikimedia.org/wikipedia/commons/1/1f/Subrahmanyan_Chandrasekhar.jpg">
@@ -199,3 +204,5 @@ expr5 = expr4 // ToValues; // AbsoluteTiming
 expr6 = expr5 // Simplify; // AbsoluteTiming
 ```
 {% endraw %}
+
+🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉 New Year 🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉🎉 

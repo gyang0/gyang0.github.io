@@ -1883,6 +1883,16 @@
 
             "scale": 0.25,
             "translate": [55, 55]
+        },
+        {
+            "id": 188,
+            "date": 20261231,
+            "tags": "rose pink wine metal alcohol",
+            "desc": "Pinot Noir to wrap up 2026. Slight damage from screw. Kind of poetic.",
+            "image": "cap1.jpg",
+
+            "scale": 0.1,
+            "translate": [0, 0]
         }
         
     ]
