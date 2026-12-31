@@ -157,6 +157,7 @@ This is the code I used in a failed attempt to automatically do the Fierz-Pauli 
 
 Requires <a href="https://josmar493.dreamhosters.com/" target="_blank">xAct for Mathematica</a>.
 
+{% raw %}
 ```mathematica
 << xAct`xCoba`
 
@@ -168,8 +169,12 @@ DefMetric[-1, g[-a, -b], CD, PrintAs -> "g"]
 DefConstantSymbol[m, PrintAs -> "M"]
 
 f[r_] := 1 - 2 m/r
-gMat = {{-f[r[]], 0, 0, 0}, {0, 1/f[r[]], 0, 0}, {0, 0, r[]^2, 0}, {0,
-     0, 0, r[]^2 Sin[th[]]^2}};
+gMat = {
+    {-f[r[]], 0, 0, 0},
+    {0, 1/f[r[]], 0, 0},
+    {0, 0, r[]^2, 0},
+    {0, 0, 0, r[]^2 Sin[th[]]^2}
+};
 MetricInBasis[g, -ch, gMat]
 MetricCompute[g, ch, All]
 
@@ -193,3 +198,4 @@ expr4 = expr3 // TraceBasisDummy; // AbsoluteTiming
 expr5 = expr4 // ToValues; // AbsoluteTiming
 expr6 = expr5 // Simplify; // AbsoluteTiming
 ```
+{% endraw %}
